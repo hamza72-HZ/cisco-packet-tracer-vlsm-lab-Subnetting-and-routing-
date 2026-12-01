@@ -2,7 +2,8 @@
 
 Práctica de diseño de redes implementada en **Cisco Packet Tracer**. El proyecto aplica **VLSM (Variable Length Subnet Masking)** sobre la red base `192.168.5.0/24` para optimizar el direccionamiento IPv4 de 4 subredes LAN y 1 enlace WAN, junto con **enrutamiento estático** para garantizar conectividad total entre todos los equipos.
 
-![Topología de red](topologia.png)
+<img width="1911" height="948" alt="image" src="https://github.com/user-attachments/assets/baacfbb7-4e0e-4487-8600-dd183c93a3dd" />
+
 
 ## 1. Tabla de Direccionamiento VLSM
 
